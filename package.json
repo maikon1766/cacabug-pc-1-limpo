@@ -19,9 +19,9 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "com.maikon.cacabug.pc",
-    "productName": "Caça-Bug",
-    "executableName": "CacaBug",
+    "appId": "com.maikon.cacabug.pc.ncaca54",
+    "productName": "Caça-Bug (Caca54)",
+    "executableName": "CacaBug-ncaca54",
     "directories": {
       "output": "release"
     },
@@ -43,13 +43,13 @@
       "perMachine": false,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Caça-Bug",
-      "artifactName": "CacaBug-Instalar.exe",
+      "shortcutName": "Caça-Bug (Caca54)",
+      "artifactName": "CacaBug-ncaca54-Instalar.exe",
       "include": "electron/instalar.nsh"
     },
     "portable": {
-      "artifactName": "CacaBug-sem-instalar.exe"
+      "artifactName": "CacaBug-ncaca54-sem-instalar.exe"
     }
   },
-  "portaDoPrograma": 7710
+  "portaDoPrograma": 8121
 }
